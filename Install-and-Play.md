@@ -2,7 +2,7 @@
 this document would tell you how to install Minecraft and play.
 
 ## Install Java
-Minecraft is running on Java JDK. If you are running a Minecraft Version above 1.18 **(this server is running on 1.18.1)**, install Java [JDK17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html), and choose the right version for you hardware.
+Minecraft is running on Java JDK. If you are running a Minecraft Version above 1.18 **(this server is running on 1.19.3)**, install Java [JDK17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html), and choose the right version for you hardware.
 
 ## Install a Minecraft Launcher
 Here's some MC Launcher:  
@@ -13,4 +13,4 @@ Here's some MC Launcher:
 These are the launcher you could login **offline**, but if you purchased Minecraft Java, I recommend [MultiMC](https://multimc.org) or an official Minecraft launcher.
 
 ## Install Minecraft
-Run the launcher and **choose the Minecraft version 1.18.1 to download**, and name yourself as a player ID, then you can login and play :)
+Run the launcher and **choose the Minecraft version 1.19.3 to download**, and name yourself as a player ID, then you can login and play :)
